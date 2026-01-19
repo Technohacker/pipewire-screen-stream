@@ -1,0 +1,10 @@
+[Unit]
+Description=PipeWire Screen Stream Pod
+
+[Pod]
+PodName=pw-screen-stream
+Network=host
+UserNS=keep-id
+
+[Install]
+WantedBy=default.target

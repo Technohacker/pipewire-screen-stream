@@ -1,0 +1,17 @@
+[Unit]
+Description=PipeWire Screen Stream Capture for %i
+
+[Container]
+Image=pwss-screen-capturer.build
+ContainerName=pwss-screen-capturer-%i
+Pod=pw-screen-stream.pod
+StartWithPod=false
+
+Environment=SCREEN_SHARE_ID=%i
+#Environment=GST_DEBUG=4
+
+# For dbus
+Mount=type=bind,src=%t/bus,dst=/tmp/bus,relabel=shared
+Environment=DBUS_SESSION_BUS_ADDRESS="unix:path=/tmp/bus"
+# FIXME: Try to avoid this somehow
+SecurityLabelDisable=true

@@ -1,0 +1,9 @@
+[Unit]
+Description=PipeWire Screen Stream Capturer Build
+
+[Build]
+ImageTag=pwss-screen-capturer
+SetWorkingDirectory=PROJECT_PATH_GOES_HERE
+
+[Service]
+TimeoutStartSec=900

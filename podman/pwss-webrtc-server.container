@@ -1,0 +1,10 @@
+[Unit]
+Description=PipeWire Screen Stream WebRTC server
+
+[Container]
+Image=docker.io/bluenviron/mediamtx:1
+ContainerName=pwss-webrtc-server
+Pod=pw-screen-stream.pod
+
+[Service]
+TimeoutStartSec=900
